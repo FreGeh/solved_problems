@@ -9,9 +9,9 @@
     ],
     "timezone": "Europe/Berlin",
     "window_days": 365,
-    "start_date_window": "2025-11-30",
-    "today": "2026-11-29",
-    "grid_start": "2025-11-24",
+    "start_date_window": "2025-12-01",
+    "today": "2026-11-30",
+    "grid_start": "2025-12-01",
     "grid_weeks": 53,
     "thresholds": [
       1,
@@ -40,34 +40,6 @@
     "streak_month": 0
   },
   "per_day_year": {
-    "2025-11-24": {
-      "total": 0,
-      "by_folder": {}
-    },
-    "2025-11-25": {
-      "total": 0,
-      "by_folder": {}
-    },
-    "2025-11-26": {
-      "total": 0,
-      "by_folder": {}
-    },
-    "2025-11-27": {
-      "total": 0,
-      "by_folder": {}
-    },
-    "2025-11-28": {
-      "total": 0,
-      "by_folder": {}
-    },
-    "2025-11-29": {
-      "total": 0,
-      "by_folder": {}
-    },
-    "2025-11-30": {
-      "total": 0,
-      "by_folder": {}
-    },
     "2025-12-01": {
       "total": 1,
       "by_folder": {
@@ -1539,6 +1511,10 @@
       "by_folder": {}
     },
     "2026-11-29": {
+      "total": 0,
+      "by_folder": {}
+    },
+    "2026-11-30": {
       "total": 0,
       "by_folder": {}
     }
