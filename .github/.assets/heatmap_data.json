@@ -9,8 +9,8 @@
     ],
     "timezone": "Europe/Berlin",
     "window_days": 365,
-    "start_date_window": "2025-12-15",
-    "today": "2026-12-14",
+    "start_date_window": "2025-12-17",
+    "today": "2026-12-16",
     "grid_start": "2025-12-15",
     "grid_weeks": 53,
     "thresholds": [
@@ -1509,6 +1509,14 @@
       "by_folder": {}
     },
     "2026-12-14": {
+      "total": 0,
+      "by_folder": {}
+    },
+    "2026-12-15": {
+      "total": 0,
+      "by_folder": {}
+    },
+    "2026-12-16": {
       "total": 0,
       "by_folder": {}
     }
